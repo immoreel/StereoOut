@@ -1,0 +1,97 @@
+Stereo v4 | simplified model | ngspice
+* AC peak voltages; divide by sqrt(2) for RMS. See LEESMIJ.txt.
+* The supply has a fixed DC load. Amplifier transfers are independent of rail voltage.
+.model dsch D(Is=1u N=1.15 Rs=0.1)
+Vp p12 0 12
+Vn n12 0 -12
+Iq vp vn 27m
+Vl sl 0 DC 0 AC 5 SIN(0 5 1k)
+RsJ1 sl il 1000
+Vr sr 0 DC 0 AC 5 SIN(0 5 1k)
+RsJ2 sr ir 1000
+R1 il 0 1Meg
+R3 al tl 16k
+R5 al fl 18k
+R7 wl 0 1Meg
+R9 bl ol 100
+R11 vl 0 100k
+R21 pl 0 2.2k
+C1 il al 2.2u
+C15 ml esrC15 1000u
+ResrC15 esrC15 pl 0.2
+RleakC15 ml pl 1000000000000.0
+XU20 vl u2a u2a RC4580IP
+XU21 vl u2b u2b RC4580IP
+R13 u2a ml 47
+R14 u2b ml 47
+C5 vp 0 100n
+C6 0 vn 100n
+XU40 vl u4a u4a RC4580IP
+XU41 vl u4b u4b RC4580IP
+R17 u4a ml 47
+R18 u4b ml 47
+C9 vp 0 100n
+C10 0 vn 100n
+R2 ir 0 1Meg
+R4 ar tr 16k
+R6 ar fr 18k
+R8 wr 0 1Meg
+R10 br or 100
+R12 vr 0 100k
+R22 pr 0 2.2k
+C2 ir ar 2.2u
+C16 mr esrC16 1000u
+ResrC16 esrC16 pr 0.2
+RleakC16 mr pr 1000000000000.0
+XU30 vr u3a u3a RC4580IP
+XU31 vr u3b u3b RC4580IP
+R15 u3a mr 47
+R16 u3b mr 47
+C7 vp 0 100n
+C8 0 vn 100n
+XU50 vr u5a u5a RC4580IP
+XU51 vr u5b u5b RC4580IP
+R19 u5a mr 47
+R20 u5b mr 47
+C11 vp 0 100n
+C12 0 vn 100n
+XU10 wl bl bl TL072CP
+XU11 wr br br TL072CP
+C3 vp 0 100n
+C4 0 vn 100n
+C13 vp 0 22u
+C14 0 vn 22u
+D1 p12 vp dsch
+D2 vn n12 dsch
+Rloadol ol 0 10000
+Rloador or 0 10000
+Rloadpl pl 0 32
+Rloadpr pr 0 32
+RP1La tl wl 0.001
+RP1Lb wl 0 10000
+RP1Ra tr wr 0.001
+RP1Rb wr 0 10000
+RP2La fl vl 0.001
+RP2Lb vl 0 10000
+RP2Ra fr vr 0.001
+RP2Rb vr 0 10000
+* Linear one-pole op amps A0=100000. NO clipping, current limits, offsets,
+* PSRR, noise, distortion, parasitics or thermal model. NOT vendor models.
+.subckt TL072CP in_p in_m out
+Gpole 0 x in_p in_m 1
+Rpole x 0 100k
+Cpole x 0 5.30516477e-08
+Ebuf z 0 x 0 1
+Rout z out 75
+.ends TL072CP
+.subckt RC4580IP in_p in_m out
+Gpole 0 x in_p in_m 1
+Rpole x 0 100k
+Cpole x 0 1.326291192e-08
+Ebuf z 0 x 0 1
+Rout z out 30
+.ends RC4580IP
+.op
+.ac dec 100 1 100k
+.print ac vm(ol) vm(or) vm(pl) vm(pr)
+.end

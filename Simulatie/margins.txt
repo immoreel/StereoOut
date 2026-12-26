@@ -1,0 +1,9 @@
+16384 combinations at 1 kHz | 1k source | 32 ohm | 10 Vpp
+quantity     nominal     min     max
+zin_kohm 13.06845 12.09094 14.02843
+line_Vrms 1.24299 1.06524 1.39858
+drive_Vpk 1.55857 1.33685 1.75295
+hp_Vrms 0.79925 0.68368 0.90141
+hp_mW 19.96269 14.60663 25.39163
+branch_mApeak 8.95903 7.66301 10.21578
+theoretical_short_mApeak 33.161 28.16194 37.67347

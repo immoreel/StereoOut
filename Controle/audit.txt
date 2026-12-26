@@ -1,0 +1,8 @@
+XML: 154 pads incl. 2 unused rings, 35 nets incl. isolated rings
+All 152 mapped stripboard terminals match. R3/R4 and RV1 values changed as specified.
+Edge.Cuts: one 82.00 x 100.00 mm closed rectangular profile, 4 lines
+Drill: 142 round PTH + 12 plated slots 0.80 x 2.00 mm at all four jack patterns
+F: 154 X2 pad/net labels, 154 soldermask openings and all drill positions agree
+B: 154 X2 pad/net labels, 154 soldermask openings and all drill positions agree
+Physical copper raster 20 um/pixel, connected through PTH centres before drilling: 11781 pad pairs verified; 0 opens, 0 shorts.
+Independent check of exported data. No test of finished boards, fabrication tolerances or audio stability.

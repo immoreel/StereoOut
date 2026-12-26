@@ -1,0 +1,62 @@
+STEREO OUT  /  4 HP  /  revisie A
+=================================
+
+Start met Bouwblad.pdf. Open daarna StereoOut/StereoOut.kicad_pro in KiCad 10.
+Houd de lokale bibliotheken bij het project. De complete project-zip is voor eigen gebruik.
+Upload voor de kale hoofdprint alleen StereoOut-4HP-Gerbers.zip. Deze bevat 7 Gerbers
+en 1 Excellon-bestand. Tweelaags FR4, 1,6 mm, koper 35 µm, 82 × 100 mm.
+Controleer of de fabrikant de 12 geplateerde sleuven van 0,80 × 2,00 mm herkent.
+Er zijn geen losse verbindingsdraden nodig tussen de hoofdprint en de paneelonderdelen.
+
+Los aluminium front
+------------------
+Panel/StereoOut-4HP.ai is in Adobe Illustrator 31 opgeslagen in CMYK. Het tekengebied is
+20 × 128,5 mm. De buitencontour staat in EDGE, de gaten en sleuven in CUT en de opdruk
+in PRINT. De teksten zijn als paden getekend. Snijlijnen niet meeprinten. De DXF is
+alleen voor de mechanische bewerking, in mm. De SVG is een alternatief voor de AI.
+Controleer de schaal van de papieren pasmal. De tekening is bedoeld voor exact de jacks
+en potmeters van de stuklijst. De jacks hebben een ashoogte van 7 mm en de regelaars
+6,5 mm. De componentzijde wijst vanaf de voorkant gezien naar rechts. De vrije ruimte
+is klein. Let op de liggende C15/C16, de gesoldeerde pennen en de aangrenzende modules.
+Bestel eerst een proefserie. De mechanische passing is nog niet fysiek getest.
+
+Werking
+-------
+J1 en J2 zijn onafhankelijke mono-ingangen voor TS-stekkers. De ringen blijven vrij.
+Geen interne mono-normalisatie. J3 is ongebalanceerde stereo-lijnuitgang. J4 is stereo
+voor hoofdtelefoon. Beide zijn TRS met L op de tip en R op de ring.
+RV1 en RV2 zijn elk dubbel 10 kOhm audio. In stripboard v4 was RV1 dubbel 50 kOhm.
+R3 en R4 zijn aangepast van 82 kOhm naar 16 kOhm. Ingangsimpedantie circa 13 kOhm.
+De vier opamphelften per hoofdtelefoonkanaal hebben elk hun eigen weerstand van 47 ohm.
+De nominale gezamenlijke serieweerstand is 11,75 ohm, exclusief elco en opamps.
+Reken dus op invloed van de hoofdtelefoonimpedantie. C15/C16 moeten bipolair zijn.
+
+Controle
+--------
+De ERC en de DRC met schemavergelijking zijn uitgevoerd met KiCad 10.0.0. De rapporten
+vermelden ook de standaard genegeerde testsoorten. Geen afzonderlijke DRC-uitsluitingen.
+De geteste en de geleverde print zijn byte voor byte vergeleken. De gerbercontrole
+vergelijkt X2-padnamen, soldeermaskers, boorcoördinaten en de fysieke koperverbindingen op
+een raster van 20 µm met de schemanetlijst. Zie Controle/. De beide ongebruikte ringpinnen
+zijn apart geteld. Het SPICE-model is een vereenvoudigd lineair model, zonder clippen,
+stroombegrenzing, vervorming, thermische effecten of werkelijke parasitaire componenten.
+Simulatie/model.cir kan in ngspice worden geopend. De spanningen in audio.csv zijn RMS.
+De resultaten zijn berekeningen, geen metingen. Er is geen beveiligingsrelais voor J4.
+De condensatoren blokkeren blijvende DC maar kunnen een puls doorlaten. Meet met
+weerstandsbelastingen en oscilloscoop, zonder hoofdtelefoon, zoals in het bouwblad.
+
+Onderdeelgegevens en ontwerpbronnen
+----------------------------------
+https://tech.alpsalpine.com/e/products/detail/RK09712200HA/
+https://tech.alpsalpine.com/cms.media/product_catalog_rv_01_rk097_en_d953249ce7.pdf
+https://s3.amazonaws.com/snapeda/datasheet/SJ1-3533_Same_Sky.pdf
+https://www.nichicon.com/en-us/part/ues1c102mhm/5398/
+https://www.ti.com/lit/ds/symlink/rc4580.pdf
+https://www.ti.com/lit/ds/symlink/tl072.pdf
+https://www.doepfer.de/a100_man/a100m_e.htm
+
+De lokale footprints komen uit de KiCad 10-bibliotheken (KiCad Library Team en bijdragers,
+CC BY-SA 4.0 met KiCad-uitzondering, https://www.kicad.org/libraries/license/ en
+https://creativecommons.org/licenses/by-sa/4.0/). De opdruk van IDC en RK097 is aangepast.
+Overlappende freeslijnen van de RK097 zijn verwijderd. SJ1-3533 en BP_D16_L25_Lying zijn
+projectspecifieke footprints. Niet elk onderdeel heeft een 3D-model.

@@ -1,0 +1,23 @@
+﻿Aantal;Referenties;Waarde;Uitvoering;Footprint
+2;C1, C2;2u2;2,2 µF folie 63 V, steek 5 mm, max 7,2 × 7,2 mm grondvlak, max hoogte 15 mm;AudioV4:C_Rect_L7.2mm_W7.2mm_P5.00mm
+10;C3, C4, C5, C6, C7, C8, C9, C10, C11, C12;100n;100 nF 50 V X7R, steek 5 mm, max. 5 × 2,5 mm;AudioV4:C_Disc_D5.0mm_W2.5mm_P5.00mm
+2;C13, C14;22u;22 µF 25 V elco, Ø 5 mm, steek 2,5 mm;AudioV4:CP_Radial_D5.0mm_P2.50mm
+2;C15, C16;1000u BP;Nichicon UES1C102MHM 1000 µF 16 V bipolair, Ø 16 × 25 mm, steek 7,5 mm, liggend;AudioV4:BP_D16_L25_Lying
+2;D1, D2;1N5819;Schottky DO-41, band bij K;AudioV4:D_DO-41_SOD81_P10.16mm_Horizontal
+4;J1, J2, J3, J4;SJ1-3533;Same Sky 3,5 mm TRS haaks, schroefdraad met moer, SJ1-3533;AudioV4:SJ1-3533
+1;J5;EURORACK;2x5 omkaste haakse IDC-header, 2,54 mm, controleer nok en pin 1;AudioV4:IDC-Header_2x05_P2.54mm_Horizontal
+4;R1, R2, R7, R8;1M;Metaalfilm 1%, 0,25 W axiaal DIN0207;AudioV4:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+2;R3, R4;16k;Metaalfilm 1%, 0,25 W axiaal DIN0207;AudioV4:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+2;R5, R6;18k;Metaalfilm 1%, 0,25 W axiaal DIN0207;AudioV4:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+2;R9, R10;100R;Metaalfilm 1%, 0,25 W axiaal DIN0207;AudioV4:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+2;R11, R12;100k;Metaalfilm 1%, 0,25 W axiaal DIN0207;AudioV4:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+8;R13, R14, R15, R16, R17, R18, R19, R20;47R;Metaalfilm 1%, 0,25 W axiaal DIN0207;AudioV4:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+2;R21, R22;2k2;Metaalfilm 1%, 0,25 W axiaal DIN0207;AudioV4:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+2;RV1, RV2;10k log;Alps Alpine RK09712200HA dubbel 10 kOhm log 15A, horizontaal, 6 mm D-as;AudioV4:Potentiometer_Alps_RK097_Dual_Horizontal
+1;U1;TL072CP;Texas Instruments DIP-8, 7,62 mm;AudioV4:DIP-8_W7.62mm_Socket
+4;U2, U3, U4, U5;RC4580IP;Texas Instruments DIP-8, 7,62 mm;AudioV4:DIP-8_W7.62mm_Socket
+5;Montage;;IC-voet DIP-8 7,62 mm;
+2;Montage;;Knop ca. Ø 12 mm voor 6 mm D-as;
+1;Montage;;Voedingskabel Eurorack 10 naar 16 pinnen;
+1;Montage;;Frontpaneel 4 HP, 1,5 mm aluminium;
+2;Montage;;Passende rackschroeven met ringen;
